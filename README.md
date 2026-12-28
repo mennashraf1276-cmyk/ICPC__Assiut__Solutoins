@@ -34,5 +34,20 @@ A clean, well-structured collection of **C++** solutions for **ICPC Assiut Unive
 
 ## Build & Run
 ```bash
+---
+
+## Printable Cheat Sheet & Visual Hub
+
+> [!TIP]
+> **Print Ready:** Open this README in your browser, press `Ctrl + P` (enable *Background graphics*), and save as PDF for a desk reference sheet.
+
+### Pattern Radar (Visual Map)
+```text
+ICPC Assiut Training (C++17)
+ ├── Arrays & Order      ──▶ Subarrays (Q), Permutation (R), Mirror (W)
+ ├── 2D Grids & Math     ──▶ Search (S), Diagonals (T), 8-Neighbors (X)
+ ├── Fast Queries        ──▶ Prefix Sum (Y), Binary Search (Z)
+ ├── Frequency & State   ──▶ Frequency Array (V), Subsequence (U)
+ └── Core Foundations    ──▶ Max Subarray, MinMax, Check Code, Fibonacci
 g++ -O2 -std=c++17 solution.cpp -o solution
 ./solution
